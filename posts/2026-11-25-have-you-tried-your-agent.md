@@ -27,3 +27,5 @@ We already built a world that increasingly sidelines people without smartphones.
 In another 10-20 years, will the same be true but with AI agents?
 
 The question, “Have you tried downloading our app?” will transform into, “Have you tried using your agent with ours?”
+
+<a href="https://news.ycombinator.com/item?id=50691280"><img src="https://cdn.jim-nielsen.com/blog/2026/best-used-with.png" width="800" height="450" alt="Text reading “This product is best used with” above three buttons: Claude, ChatGPT, and Gemini." data-og-image /></a>
