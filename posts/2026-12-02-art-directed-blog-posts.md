@@ -42,7 +42,7 @@ Actually, you can probably guess. But I brought receipts.
 
 [Variant 3](https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-3.html):
 
-<img src="https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-3-preview.png" width="707" height="629" alt="Jim Nielsen’s blog post titled “Addition By Subtraction” (Nov 8, 2026) discussing removal of functionality and icon gallery sizes, with a screenshot of an icon gallery interface." />
+<img src="https://cdn.jim-nielsen.com/blog/2026/art-direction/making-a-website-in-2026-3-preview.png" width="707" height="629" alt="Jim Nielsen’s blog post titled “Addition By Subtraction” (Nov 8, 2026) discussing removal of functionality and icon gallery sizes, with a screenshot of an icon gallery interface." data-og-image />
 
 ### Post 2: “Addition By Subtraction”
 
