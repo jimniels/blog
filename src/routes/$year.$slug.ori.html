@@ -10,6 +10,7 @@
     title: post.title,
     path: post.path,
     description,
+    ogImageUrl: post.ogImageUrl,
     head: `
       <link rel="canonical" href="${post.permalink}" />
       <meta property="og:type" content="article" />
@@ -22,10 +23,6 @@
         content="@jimniels@mastodon.social"
       />
       <meta name="twitter:site" content="@jimniels" />
-      ${post.ogImageUrl
-        ? `<meta property="og:image" content="${post.ogImageUrl}" />
-           <meta name="twitter:card" content="summary_large_image" />`
-        : ""}
     `
   }
 
