@@ -2,7 +2,7 @@
 
 # Netlify Public Folder, Part III: How? The Winding Road to Making a Local Folder Sync to Netlify’s Global CDN
 
-This is part final installment in a three part series:
+This is part final installment in a three-part series:
 
 - [Netlify Public Folder, Part I: What?](/2019/netlify-public-folder-part-i-what/)
 - [Netlify Public Folder, Part II: Why?](/2019/netlify-public-folder-part-ii-why/)

@@ -6,7 +6,7 @@
 
 I’d never read this before. It‘s a document from the React team stating, essentially, the philosophical underpinnings of why the build software they way they do.
 
-One of the things I found interesting was their perspective on `setState()` and why it’s asynchronous. After all the things that’ve been said about `setState()` their articulation about how they think about it is probably the most helpful I’ve heard and what we should teach to beginners: that it’s not so much about “setting state” as it is “scheduling an update”. of what `setState()` a
+One of the things I found interesting was their perspective on `setState()` and why it’s asynchronous. After all the things that’ve been said about `setState()` their articulation about how they think about it is probably the most helpful I’ve heard and what we should teach to beginners: that it’s not so much about “setting state” as it is “scheduling an update”.
 
 > There is an internal joke in the team that React should have been called “Schedule” because React does not want to be fully “reactive”.
 
