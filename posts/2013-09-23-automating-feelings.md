@@ -6,7 +6,7 @@
 
 Social networks (and digital products) are now focusing on providing tools to help users express how they feel. Structuring human emotion into a machine-readable format might possibly be the next holy grail of the digital world.
 
-However, these seemingly innocuous tools have the power to change us by changing the way we express ourselves. If you have have an emotion that cannot be encapsulated in any available emoji, did you really feel it? At least by putting *some* type of graphically-expressible emotional symbol in a post you (and your friends) will know you felt *something*.
+However, these seemingly innocuous tools have the power to change us by changing the way we express ourselves. If you have an emotion that cannot be encapsulated in any available emoji, did you really feel it? At least by putting *some* type of graphically-expressible emotional symbol in a post you (and your friends) will know you felt *something*.
 
 The problem is human emotion is so heterogeneous, nuanced, and penetrating that language itself often falls short of describing it. How many times have you heard, “There are no words to describe this”?
 
