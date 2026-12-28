@@ -8,7 +8,7 @@ Now I’m gonna post another example.
 
 On my icon sites, I have a little widget that allows you to resize the icons you’re looking at.
 
-<img src="https://cdn.jim-nielsen.com/blog/2026/icon-sizes-comparison.png" width="900" height="512" alt="" data-og-image />
+<img src="https://cdn.jim-nielsen.com/blog/2026/icon-sizes-comparison.png" width="900" height="512" alt="The size selector changes the app icon grid from two large icons per row to six small ones." data-og-image />
 
 Previously, [I implemented this functionality as a web component](https://blog.jim-nielsen.com/2023/web-components-icon-galleries/) that looked something like this:
 

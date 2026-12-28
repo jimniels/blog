@@ -34,7 +34,7 @@ src/
   lib/          server-side logic that must stay JS
   client/       browser JS, inlined into pages at build time
   styles/       CSS, concatenated into /styles.css by site.ori
-  icons/        Heroicons.ori — the single source for every icon
+  icons/        Heroicons.ori — the single source for every UI icon
   data/         YAML data files
   static/       copied verbatim
 ```
@@ -162,7 +162,7 @@ consumers first, or the build breaks with a module-resolution error.
 
 ## Icons
 
-Every icon comes from `icons/Heroicons.ori`, keyed by how it's used here rather
+Every UI icon comes from `icons/Heroicons.ori`, keyed by how it's used here rather
 than by its upstream filename (`sun`/`moon` are the theme picker's light/dark).
 Heroicons are fetched from GitHub at build time and cached; `json-feed` and
 `hacker-news` are inlined because they aren't Heroicons.
@@ -170,6 +170,14 @@ Heroicons are fetched from GitHub at build time and cached; `json-feed` and
 Add a key there rather than committing an SVG file. Keep the set tight — it is
 currently exactly 1:1 with what's referenced. Note that an offline cold build
 will fail, since no local copies remain.
+
+A build can succeed with template warnings and literal `undefined` in place of
+an SVG. Check the generated HTML when those warnings appear.
+
+Browser and feed icons live in `src/static/`. Keep the square feed images in
+both `feed.*` routes separate from the rectangular social preview. For a custom
+post preview, give the `<img data-og-image>` descriptive `alt` text. The build
+uses it for `og:image:alt`.
 
 ## Known rough edges
 

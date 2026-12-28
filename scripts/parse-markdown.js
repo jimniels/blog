@@ -21,6 +21,7 @@ let footnotes = "";
  * @type {string}
  */
 let ogImageUrl = null;
+let ogImageAlt = "";
 
 /**
  * Take a string of markdown and return the parsed HTML with an object
@@ -31,7 +32,8 @@ let ogImageUrl = null;
  *   externalLinks: ExternalLinks,
  *   internalLinks: InternalLinks,
  *   footnotes: Footnotes,
- *   ogImageUrl: OgImageUrl
+ *   ogImageUrl: OgImageUrl,
+ *   ogImageAlt: string
  * }}
  */
 export default function parseMarkdown(markdown) {
@@ -40,10 +42,11 @@ export default function parseMarkdown(markdown) {
   externalLinks = [];
   footnotes = "";
   ogImageUrl = "";
+  ogImageAlt = "";
 
   const html = marked(markdown);
 
-  return { html, externalLinks, internalLinks, footnotes, ogImageUrl };
+  return { html, externalLinks, internalLinks, footnotes, ogImageUrl, ogImageAlt };
 }
 
 // Footnotes
@@ -117,9 +120,10 @@ const renderer = {
   // Images
   html(html) {
     if (html.includes("data-og-image") && !ogImageUrl) {
-      const srcMatch = html.match(/src="([^"]+)"/);
+      const srcMatch = html.match(/\ssrc="([^"]+)"/);
       if (srcMatch) {
         ogImageUrl = srcMatch[1];
+        ogImageAlt = html.match(/\salt="([^"]*)"/)?.[1] ?? "";
       } else {
         console.log("Warning: found `data-og-image` but no `src`", html);
       }

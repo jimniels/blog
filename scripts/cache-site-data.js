@@ -115,7 +115,7 @@ async function getSiteData() {
 
     // Convert markdown to HTML & get links data
     const markdownSansTagsAndTitle = markdownByLine.join("\n");
-    const { html, externalLinks, internalLinks, footnotes, ogImageUrl } =
+    const { html, externalLinks, internalLinks, footnotes, ogImageUrl, ogImageAlt } =
       parseMarkdown(markdownSansTagsAndTitle);
     post.wordCount = markdownSansTagsAndTitle.split(" ").length;
     post.characterCount = markdownSansTagsAndTitle.length;
@@ -123,6 +123,7 @@ async function getSiteData() {
     post.footnotes = footnotes;
     if (ogImageUrl) {
       post.ogImageUrl = ogImageUrl;
+      post.ogImageAlt = ogImageAlt;
     }
 
     // "2019-06-12-my-post-slug.md" -> "2019-06-12-my-post-slug"

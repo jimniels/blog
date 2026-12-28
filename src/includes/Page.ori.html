@@ -34,12 +34,16 @@ https://www.github.com/jimniels/blog/
   <head>
     <title>${page.title ? `${page.title} - ` : ""}${site.name}</title>
 
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 256x256" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="stylesheet" href="/styles.css" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="author" content="Jim Nielsen" />
     <meta name="description" content="${metaDescription}" />
     <meta property="og:image" content="${page.ogImageUrl || `${site.origin}/og-image.png`}" />
+    <meta property="og:image:alt" content="${page.ogImageUrl ? page.ogImageAlt : "Jim Nielsen’s white monogram framed in a white square on a red background."}" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="me" href="https://github.com/jimniels" />
     <link rel="me" href="https://twitter.com/jimniels" />

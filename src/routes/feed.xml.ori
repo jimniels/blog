@@ -6,6 +6,11 @@
       <title>${site.name}</title>
       <description></description>
       <link>${site.origin}</link>
+      <image>
+        <url>${site.origin}/icon-512.png</url>
+        <title>${site.name}</title>
+        <link>${site.origin}</link>
+      </image>
       <atom:link href="${site.origin}/feed.xml" rel="self" type="application/rss+xml" />
       ${Tree.map(site.posts.slice(0, 10), (post) => `
         <item>

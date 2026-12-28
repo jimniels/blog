@@ -10,7 +10,7 @@ This isn’t, however, just the story of Apple’s Creator Studio icons. It’s 
 
 For example, take a look at some of Apple’s other apps like [iMovie](https://www.macosicongallery.com/apps/408981434/):
 
-<img src="https://cdn.jim-nielsen.com/blog/2026/rotten-icons-macos-imovie.png" width="784" height="176" alt="" data-og-image />
+<img src="https://cdn.jim-nielsen.com/blog/2026/rotten-icons-macos-imovie.png" width="784" height="176" alt="The iMovie app icon across versions of macOS." data-og-image />
 
 Or [Remote Desktop](https://www.macosicongallery.com/apps/409907375/):
 

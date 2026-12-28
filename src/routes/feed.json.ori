@@ -4,6 +4,8 @@
   title: site.name
   home_page_url: site.origin
   feed_url: `${site.origin}/feed.json`
+  icon: `${site.origin}/icon-512.png`
+  favicon: `${site.origin}/icon-192.png`
   author: {
     name: "Jim Nielsen"
     url: "https://jim-nielsen.com/"
