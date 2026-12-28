@@ -22,7 +22,7 @@ And I sketched some ideas around a “splash screen” the user would see when v
 
 ![Photo of integration splash screen sketch](https://cdn.jim-nielsen.com/blog/2017/gw-integrations-sketch-4.jpg)
 
-Once I had created rough sketches that depcited all the views and interactions that were needed by the feature, I began creating more high fidelity mocks in Sketch app. Once I had all those worked out, I linked them all together in Invision to get a feel for UI interactions.
+Once I had created rough sketches that depicted all the views and interactions that were needed by the feature, I began creating more high fidelity mocks in Sketch app. Once I had all those worked out, I linked them all together in Invision to get a feel for UI interactions.
 
 I don’t have the individual mocks to show here, but I do have a big animated `.gif` that’ll show what the screens looked like when a user setup the Stripe integration. Enjoy:
 

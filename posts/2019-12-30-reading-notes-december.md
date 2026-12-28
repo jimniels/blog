@@ -34,7 +34,7 @@ I wonder if this is happening in pockets software design and development, for be
 
 ## Article: [“The Principles of Versioning in Go”](https://research.swtch.com/vgo-principles)
 
-This piece is quite an exhuastive look at why the folks behind Go version the way they do. I found the entire thing quite an interesting analysis of semver and versioning software. So if you’re interested in that kind of computer science stuff, read the whole thing!
+This piece is quite an exhaustive look at why the folks behind Go version the way they do. I found the entire thing quite an interesting analysis of semver and versioning software. So if you’re interested in that kind of computer science stuff, read the whole thing!
 
 While the article deals specifically with the topic of versioning in software, I found this commentary about code aesthetics to have many parallels to design. I thought it was a good articulation of how I feel about keeping links underlined—and in many cases the default “blue”—on the web.
 

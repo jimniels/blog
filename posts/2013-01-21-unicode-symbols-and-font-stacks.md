@@ -12,7 +12,7 @@ I began by simply inserting the character reference in my markup with the defaul
 
 ![Black Star Unicode Using Helvetica and Arial Unicode MS](https://cdn.jim-nielsen.com/blog/2013/black-star-unicode-arial-helvetica.png)
 
-Notice the size difference? It appears the black star unicode symbol is not supported by my default stack of Helvetica. In order to display the character, each browser is resorting to a font of it's own choosing that *does* support it. In this case, each browsers is choosing a different font; hence the size discrepancy.
+Notice the size difference? It appears the black star unicode symbol is not supported by my default stack of Helvetica. In order to display the character, each browser is resorting to a font of its own choosing that *does* support it. In this case, each browsers is choosing a different font; hence the size discrepancy.
 
 By resorting to a font stack that supports the black star glyph (in this case Arial Unicode MS), I achieved consistent sizing across browsers. You can see the differences and similarities in this blown up photo:
 

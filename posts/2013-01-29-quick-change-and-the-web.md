@@ -1,6 +1,6 @@
 # Quick Change and the Web
 
-Can you really change the world over night?
+Can you really change the world overnight?
 
 > In both the web and in our greater community, I see people despair that change doesn’t happen more quickly. That we can’t make the world better overnight. But if this year has taught me anything, it is that we can’t ignore the hard work that needs to be done. And that we all must take up the charge to make the world better than it we found it — both on the web and in our society. - [Jason Grigsby](http://alistapart.com/article/what-we-learned-in-2012)
 

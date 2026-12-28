@@ -4,7 +4,7 @@
 
 ## The Problem: Poor URL Design
 
-Confession: when I initially setup my [icon](http://iosicongallery.com/) [gallery](http://macosicongallery.com/) [sites](http://watchosicongallery.com/), I did’t really know what I was doing. I knew I had to have URLs for each icon, so I merely copied what I saw lots of other blogs doing those days. I setup my URL structure like so:
+Confession: when I initially setup my [icon](http://iosicongallery.com/) [gallery](http://macosicongallery.com/) [sites](http://watchosicongallery.com/), I didn’t really know what I was doing. I knew I had to have URLs for each icon, so I merely copied what I saw lots of other blogs doing those days. I setup my URL structure like so:
 
 `/:category/:slug/`
 

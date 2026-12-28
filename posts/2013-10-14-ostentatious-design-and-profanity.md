@@ -2,7 +2,7 @@
 
 I’m not sure why, but people love to curse. In fact, curse words are losing their potency and becoming increasingly banal because of overuse.
 
-For example, my Dad rarely cursed. When he did, it was never anything more than ‘damn’ or ‘hell’. However, when he used those words you knew he was mad. And if by some chance he said ‘shit’, well then you had better get as far away as possible because he was mad as a hornet (most likely from striking his thumb with a hammer). Now-a-days, it seems as though the use of profanity really gives no intimation into someone’s mood.
+For example, my Dad rarely cursed. When he did, it was never anything more than ‘damn’ or ‘hell’. However, when he used those words you knew he was mad. And if by some chance he said ‘shit’, well then you had better get as far away as possible because he was mad as a hornet (most likely from striking his thumb with a hammer). Nowadays, it seems as though the use of profanity really gives no intimation into someone’s mood.
 
 ## Profanity in Human Language
 

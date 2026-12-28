@@ -1,6 +1,6 @@
 # The Evolution of Creativity
 
-John Mayer, an incredibly influential and accomplished guitarist, speaks about the evolution of his personal skill set in [this recording at Abbey Road](http://www.youtube.com/watch?v=mm8G5-pug_w). These were a few points I found fascinating is his commentary on creativity:
+John Mayer, an incredibly influential and accomplished guitarist, speaks about the evolution of his personal skill set in [this recording at Abbey Road](http://www.youtube.com/watch?v=mm8G5-pug_w). These were a few points I found fascinating in his commentary on creativity:
 
 - Personal development comes about through failure, often times in the failure to imitate someone else’s success.
 - Exponential development of any skill is easy at the outset, but that type of rapid improvement doesn’t last forever.
