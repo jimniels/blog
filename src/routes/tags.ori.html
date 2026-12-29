@@ -46,7 +46,7 @@
     `
   }
 
-  return = <server/Layouts.js>.Page({ site, page }, _template())
+  return = <includes/Page.ori.html>({ site, page }, _template())
 }.return
 ---
 
@@ -81,7 +81,7 @@
           "
         >
           <small>${posts.length}</small>
-          ${server/Heroicons.ori/chevron-right}
+          ${icons/Heroicons.ori/chevron-right}
         </span>
       </a>
     </li>
