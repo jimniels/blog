@@ -16,7 +16,7 @@ Michael has [written a little about our collective progress thus far](https://me
 
 ## Jim Nielsen, Private Eye-con
 
-If you you’re going to create a book showcasing great icon designs, you’re going to need a lot of great icons. This is where my talents come in. You see, as previously mentioned, I’ve been curating interesting iOS icon designs for the last seven years (I suppose you could say this book has been seven years in the making). I don’t even know where I’d start if I didn’t have my gallery as a resource to comb through (then again, I’m sure I wouldn’t be involved in this project at all if I wasn’t the creator and curator of my gallery site). But as you could probably guess, a website is a little different than a book.
+If you’re going to create a book showcasing great icon designs, you’re going to need a lot of great icons. This is where my talents come in. You see, as previously mentioned, I’ve been curating interesting iOS icon designs for the last seven years (I suppose you could say this book has been seven years in the making). I don’t even know where I’d start if I didn’t have my gallery as a resource to comb through (then again, I’m sure I wouldn’t be involved in this project at all if I wasn’t the creator and curator of my gallery site). But as you could probably guess, a website is a little different than a book.
 
 In order to print other people’s intellectual property we needed to get the consent of each icon’s owner. Michael put together a great little legal agreement that each icon owner could sign, essentially granting us permission to print *their* artwork in *our* book. Once we had the legal agreement put together, we just needed some people to send it to.
 

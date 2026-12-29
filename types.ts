@@ -30,6 +30,7 @@ export type Post = {
   contents: string; // Originally the markdown, converted to HTML in metalsmith
   tags: Array<string>;
   wordCount: number;
+  characterCount: number;
   pageviews?: number; // Pageviews according to netlify analytics
   hackerNews?: {
     url: string;
@@ -38,6 +39,7 @@ export type Post = {
   };
   isFav: boolean;
   footnotes: string; // Could be an empty string, meaning no footnotes
+  ogImageAlt?: string;
   ogImageUrl?: string; // URL of the first <img> with data-og-image attribute
 };
 

@@ -1,10 +1,10 @@
-#designProcess
+#design Process
 
 # Everything But Visual Design
 
-As our product has matured, our team has expanded, and our marketing site’s information has evolved, we’ve discovered a need to holistically re-approach [our public facing marketing site](http://kindlingapp.com). So I’ve recently been doing some initial design thinking around what we’re internally calling “Marketing Site 2.0”.
+As our product has matured, our team has expanded, and our marketing site’s information has evolved, we’ve discovered a need to holistically re-approach [our public-facing marketing site](http://kindlingapp.com). So I’ve recently been doing some initial design thinking around what we’re internally calling “Marketing Site 2.0”.
 
-This realization started as a discussion amongst two or three of us internally. That discussion evolved into a formal meeting where we tossed ideas around the room, sketched them out on a white board, and took notes. Those notes were jotted down as  guidelines for further guidance in developing the hazy idea of “Marketing Site 2.0” (it is worth noting that all of this happened over the course of a few weeks, in and out of other more pressing meetings and projects).
+This realization started as a discussion amongst two or three of us internally. That discussion evolved into a formal meeting where we tossed ideas around the room, sketched them out on a white board, and took notes. Those notes were jotted down as guidelines for further guidance in developing the hazy idea of “Marketing Site 2.0” (it is worth noting that all of this happened over the course of a few weeks, in and out of other more pressing meetings and projects).
 
 Once we had a loose rubric to follow you might think I jumped right into the visual design of the new site, but I didn’t. Don’t get me wrong, I wanted to because that’s the exciting part. But experience has taught me that putting any work into high fidelity  visuals this early would prove an inefficient use of time. The next hurdle was getting buy-in from stakeholders in the marketing site, which meant basically every major head in the company.
 

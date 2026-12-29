@@ -4,7 +4,7 @@
 
 ![Completed Kindling stamp](https://cdn.jim-nielsen.com/blog/2014/kindling-stamp-completed-1.jpg)
 
-This project all started with an idea: how about a rubber stamp of Kindling’s brand that could be used (amongst other things) in composing personlized correspondence from Kindling? I put the idea into [Kindling](http://kindlingapp.com) to see if it would take hold.
+This project all started with an idea: how about a rubber stamp of Kindling’s brand that could be used (amongst other things) in composing personalized correspondence from Kindling? I put the idea into [Kindling](http://kindlingapp.com) to see if it would take hold.
 
 ![Screenshot of stamp idea in Kindling](https://cdn.jim-nielsen.com/blog/2014/kindling-stamp-idea.jpg "The idea for a Kindling stamp…in Kindling! Whoa.")
 

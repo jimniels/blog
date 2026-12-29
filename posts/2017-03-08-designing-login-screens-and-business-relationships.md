@@ -2,7 +2,7 @@
 
 # Designing Cross-Application Login Screens (and Business Relationships)
 
-One of the tasks I’m tackling at Insight is bringing coherence and consistency to the plethora of user-facing applications that the company offers to its customers. A few of my colleagues dedicatedly worked on officially documententing what exactly our offerings are as a company and how those offerings relate to each another. Once those definitions began to take form, I was able to enter the scene and start playing with the visual aspect of product defintion in order to sell the future direction of the company’s product lines to company stakeholders. It’s easier to communicate to stakeholders the importance and value of internal product consistency with visuals than it is with words; truly an image is worth a thousand words.
+One of the tasks I’m tackling at Insight is bringing coherence and consistency to the plethora of user-facing applications that the company offers to its customers. A few of my colleagues dedicatedly worked on officially documenting what exactly our offerings are as a company and how those offerings relate to each another. Once those definitions began to take form, I was able to enter the scene and start playing with the visual aspect of product definition in order to sell the future direction of the company’s product lines to company stakeholders. It’s easier to communicate to stakeholders the importance and value of internal product consistency with visuals than it is with words; truly an image is worth a thousand words.
 
 One of my overarching design goals at Insight has been to unify all  applications under one consistent visual aesthetic, making the company’s software offerings look like a consistent, cohesive set of tools. Taking into account this goal of a new consistent visual direction for the company in concert with the newly-documented product definitions from my colleagues, I decided to try laying down a cross-application design direction for our products’ login screens. Why login screens? Login screens were a good place to start formulating a design system of patterns and brand hierarchy that could be back-ported into existing products as well as carried forward into future products (i.e. if we created a new web application, we would already have a template for its structure and layout).
 
@@ -16,7 +16,7 @@ The product login screens provided a great workspace to explore the relationship
 
 ## v1: Playing with Brand Hierarchy
 
-Designing the login screens dictated that I spend time thinking about how Insights applications would be branded, both to internal and external users. Product name, product family name, and partner/customer brand all had to be taken into account and represeted somehow in each application.
+Designing the login screens dictated that I spend time thinking about how Insights applications would be branded, both to internal and external users. Product name, product family name, and partner/customer brand all had to be taken into account and rerepresented somehow in each application.
 
 ![Sketch around initial logins](https://cdn.jim-nielsen.com/blog/2017/logins-sketch.jpg "Initial sketches around branding placement")
 
@@ -42,7 +42,7 @@ These screens were designed in a modular fashion where their component parts cou
 
 ![Screenshot of Risk login](https://cdn.jim-nielsen.com/blog/2017/logins-v2-risk.png)
 
-Working through the visual hierarchy of differing brands really helped us talk about and discover our product and business relationships as an organinzation.
+Working through the visual hierarchy of differing brands really helped us talk about and discover our product and business relationships as an organization.
 
 In addition to being portrayed in the application’s theme, the customer brand was married graphically with the product brand, allowing it to be read graphically from left-to-right as two component brand pieces: “{customer-brand} {product-brand}”. It reads in the mind’s eye as: “Company X’s Agent Portal”. Additionally, the product’s family is represented in the footer as a “powered by” or “part of” tag line. In practice, this graphic links to our company’s marketing site where customers can discover similar products within that family of software.
 

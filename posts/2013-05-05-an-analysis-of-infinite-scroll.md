@@ -1,4 +1,4 @@
-# An Analysis of Infinte Scrolling
+# An Analysis of Infinite Scrolling
 
 Have you ever felt exhausted by infinite scrolling?
 

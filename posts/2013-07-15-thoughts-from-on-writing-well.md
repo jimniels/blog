@@ -20,6 +20,6 @@ Have you ever tried adding a design element only to find it extremely frustratin
 
 Zinsser says writers often encounter a similar impasse in constructing sentences. The solution? Get rid of the problem element. Unfortunately, this is usually our solution of last resort:
 
-> look at the troublesome element and ask, "do I need it at all?" Probably you don't. It was trying to do an unnecessary job all along - thats why it was giving you so much grief. Remove it and watch the afflicted sentence spring to life and breathe normally. It's the quickest cure and often the best.
+> look at the troublesome element and ask, "do I need it at all?" Probably you don't. It was trying to do an unnecessary job all along - that’s why it was giving you so much grief. Remove it and watch the afflicted sentence spring to life and breathe normally. It's the quickest cure and often the best.
 
 Sometimes, the best solution is to get rid of the design element you're trying so hard to include.

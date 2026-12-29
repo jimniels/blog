@@ -115,13 +115,15 @@ async function getSiteData() {
 
     // Convert markdown to HTML & get links data
     const markdownSansTagsAndTitle = markdownByLine.join("\n");
-    const { html, externalLinks, internalLinks, footnotes, ogImageUrl } =
+    const { html, externalLinks, internalLinks, footnotes, ogImageUrl, ogImageAlt } =
       parseMarkdown(markdownSansTagsAndTitle);
     post.wordCount = markdownSansTagsAndTitle.split(" ").length;
+    post.characterCount = markdownSansTagsAndTitle.length;
     post.contents = html;
     post.footnotes = footnotes;
     if (ogImageUrl) {
       post.ogImageUrl = ogImageUrl;
+      post.ogImageAlt = ogImageAlt;
     }
 
     // "2019-06-12-my-post-slug.md" -> "2019-06-12-my-post-slug"
@@ -165,8 +167,10 @@ async function getSiteData() {
       post.pageviews = trendingPost.count;
     }
 
-    const hackerNewsPost = hackerNewsPosts.find(({ url }) =>
-      url.includes(post.path)
+    // Determine if the post is a Hacker News hit
+    const hackerNewsPost = hackerNewsPosts.find(
+      ({ url, points, num_comments }) =>
+        (points >= 100 || num_comments >= 50) && url.includes(post.path)
     );
     if (hackerNewsPost) {
       post.hackerNews = {

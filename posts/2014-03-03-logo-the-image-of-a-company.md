@@ -2,7 +2,7 @@
 
 *The following passage is an excerpt that has been rewritten and repurposed from a magazine advertisement by Westinghouse Electric in 1963 describing symbols.*
 
-A logo is a an image.
+A logo is an image.
 It is a symbol,
 a sign,
 an emblem,
