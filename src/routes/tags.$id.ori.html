@@ -1,0 +1,20 @@
+---
+(site, tag, posts) => {
+  page: {
+    title: `Posts tagged: #${tag}`,
+    path: `/tags/${tag}`,
+  }
+
+  return = <includes/Page.ori.html>({ site, page }, _template())
+}.return
+---
+
+<main class="wrapper">
+  <h1>
+    <a href="/tags/">Tags</a>
+    <small style="color: var(--c-text-light)">→</small>
+    #${tag}
+  </h1>
+
+  ${<includes/PostsList.ori.html>(Tree.plain(Tree.values(posts)))}
+</main>
